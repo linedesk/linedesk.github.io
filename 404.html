@@ -1,6 +1,8 @@
 <!doctype html><meta charset="utf-8"><title>Taskdesk</title>
 <script>
-var p = location.pathname;
-if (p.indexOf('/taskdesk-oss') === 0) location.replace('/taskdesk' + p.slice('/taskdesk-oss'.length) + location.search + location.hash);
+// Taskdesk moved to its own GitHub org (github.com/taskdeskdev, 07.12.2026); its site is https://taskdesk.dev.
+// Old links to linedesk.github.io/taskdesk/... and /taskdesk-oss/... go there.
+var p = location.pathname, m = p.match(/^\/taskdesk(-oss)?(\/.*)?$/);
+if (m) location.replace('https://taskdesk.dev' + (m[2] || '/') + location.search + location.hash);
 </script>
-<p>Not found. Taskdesk is at <a href="https://linedesk.github.io/taskdesk/">linedesk.github.io/taskdesk</a>.</p>
+<p>Not found. Taskdesk is at <a href="https://taskdesk.dev/">taskdesk.dev</a>, Linedesk at <a href="https://linedesk.ai/">linedesk.ai</a>.</p>
